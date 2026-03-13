@@ -1,0 +1,8 @@
+*.csv
+*.pkl
+*.xlsx
+*.pdf
+output/
+presentations/
+__pycache__/
+.env
